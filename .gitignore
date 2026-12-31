@@ -1,0 +1,12 @@
+# Unused raw/source images (keep repo lightweight)
+/Ajomon.jpeg
+/Gemini_Generated_Image_*.png
+/assets/profile.jpg
+/assets/profile-original.jpg
+/assets/WhatsApp Image *.jpeg
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

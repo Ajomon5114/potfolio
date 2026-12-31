@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajomon Thomas — Portfolio | Developer</title>
+  <meta name="description"
+    content="Portfolio of Ajomon Thomas — Developer building responsive web apps with HTML, CSS, JavaScript, PHP, Python/Django, and AI/ML projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ajomon Thomas Home">
+        <span class="brand-mark">AT</span>
+        <span class="brand-stack">
+          <span class="brand-text">AJOMON THOMAS</span>
+          <span class="brand-sub">PHP &amp; WEB DEVELOPER</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="availability-tag">
+          <span>AVAILABLE FOR OPPORTUNITIES</span>
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 1 14.8 9.2 23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8Z" />
+          </svg>
+        </span>
+
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Poster Hero Section -->
+    <section class="poster-hero" aria-labelledby="hero-title">
+      <div class="poster-glow" aria-hidden="true"></div>
+      <canvas id="hero-3d-canvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+
+      <!-- Giant Backdrop Wordmark -->
+      <div class="poster-backdrop-word" aria-hidden="true">DEVELOPER</div>
+
+      <div class="container poster-stage">
+        <!-- Left Column: Script Greeting + Condensed Name + Role + Bio -->
+        <div class="poster-left reveal is-visible">
+          <p class="poster-script">Hello, I'm</p>
+          <h1 id="hero-title" class="poster-name">
+            <span>AJOMON</span>
+            <span>THOMAS</span>
+          </h1>
+          <p class="poster-role">
+            DEVELOPER<br />
+            PHP &bull; PYTHON / DJANGO
+          </p>
+          <p class="poster-bio">
+            Entry-level software developer building responsive websites with HTML, CSS, JavaScript,
+            PHP, and Python/Django, alongside AI-powered music and real-time computer vision builds.
+          </p>
+
+          <div class="poster-actions">
+            <a href="#projects" class="btn btn-primary btn-sm">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="assets/Ajomon-Thomas-Resume.pdf" download="Ajomon-Thomas-Resume.pdf" class="btn btn-secondary btn-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-sm">Contact Me</a>
+          </div>
+
+          <div class="poster-location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path
+                d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+              </path>
+            </svg>
+            <span>KOTTAYAM, KERALA &bull; VERNA, GOA</span>
+          </div>
+        </div>
+
+        <!-- Center Column: Layered Transparent Portrait -->
+        <div class="poster-portrait-wrap">
+          <img src="assets/profile-cutout.png?v=3" alt="Portrait of Ajomon Thomas" class="poster-portrait" width="1120"
+            height="1200" />
+          <div class="poster-portrait-fade" aria-hidden="true"></div>
+        </div>
+
+        <!-- Right Column: Editorial Callout + Bold Metric Counters + Socials -->
+        <div class="poster-right reveal is-visible">
+          <div class="poster-tagline">
+            <span class="sparkle-ring" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2 14.4 9.6 22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4Z" />
+              </svg>
+            </span>
+            <p>
+              Turning ideas into<br />
+              reliable, user-focused<br />
+              software experiences.
+            </p>
+          </div>
+
+          <div class="poster-metrics">
+            <div class="metric-row">
+              <span class="metric-num">7.12</span>
+              <span class="metric-label">MCA CGPA<br />(2024–2026)</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-num">2</span>
+              <span class="metric-label">INDUSTRY<br />ROLES</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-num">8</span>
+              <span class="metric-label">PROJECTS<br />BUILT</span>
+            </div>
+          </div>
+
+          <div class="poster-socials" aria-label="Profile links">
+            <a href="https://github.com/Ajomon5114" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/ajomon-thomas-51ab53278" target="_blank" rel="noopener noreferrer"
+              class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:ajomonthomas741@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // About Me</span>
+          <h2 class="section-title">Building reliable web apps &amp; intelligent prototypes</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p class="about-lead">
+              I'm an entry-level software developer from <strong>Kottayam, Kerala</strong>, currently
+              working as a <strong>Developer</strong> at Biomed Ingredients Pvt. Ltd. in Verna, Goa.
+            </p>
+            <p class="about-text">
+              I have hands-on experience building and maintaining responsive websites using HTML, CSS,
+              JavaScript, PHP, and Python/Django. My daily work spans website customization, feature
+              implementation, content management, UI improvements, troubleshooting, and collaborating
+              closely with development and backend teams.
+            </p>
+            <p class="about-text">
+              Alongside web development, I've built academic projects exploring applied AI and computer
+              vision—including an AI-powered mood-based music recommendation mobile app and a real-time
+              sign-language-to-voice converter.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="mini-card">
+              <span class="mini-label">Location</span>
+              <p class="mini-value">Kottayam, Kerala &amp; Verna, Goa</p>
+            </div>
+            <div class="mini-card">
+              <span class="mini-label">Languages Spoken</span>
+              <p class="mini-value">English, Hindi, Malayalam</p>
+            </div>
+            <div class="mini-card">
+              <span class="mini-label">Certifications</span>
+              <p class="mini-value">MOOC Course in Cloud Computing &bull; Workshop on PHP</p>
+            </div>
+            <div class="mini-card">
+              <span class="mini-label">Sports Achievement</span>
+              <p class="mini-value">District-level cricket player representing Kottayam district</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // Work Experience</span>
+          <h2 class="section-title">Where I've contributed</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Developer</h3>
+                  <p class="timeline-company">Biomed Ingredients Pvt. Ltd.</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="badge badge-accent">JUL 2026 – Present</span>
+                  <span class="meta-location">Verna, Goa</span>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>Building and customizing web pages using HTML, CSS, JavaScript, and Python/Django.</li>
+                <li>Implementing website features, content management, and UI improvements based on business
+                  requirements.</li>
+                <li>Maintain websites, troubleshoot issues and carry out technical updates.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Web Developer</h3>
+                  <p class="timeline-company">Icubics Technologies Pvt. Ltd.</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="badge">01/2024 – 09/2024</span>
+                  <span class="meta-location">Kottayam, Kerala</span>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>Designed and developed a responsive website using HTML, CSS and JavaScript.</li>
+                <li>Worked with the backend team to support database connectivity and website deployment.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Database Connectivity</span>
+                <span class="tag">Deployment</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // Featured Projects</span>
+          <h2 class="section-title">Production work &amp; AI/ML builds</h2>
+        </div>
+
+        <div class="skills-filter projects-filter reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" data-project-filter="all" role="tab" aria-selected="true">All (8)</button>
+          <button class="filter-btn" type="button" data-project-filter="academic" role="tab" aria-selected="false">Academic &amp; AI (2)</button>
+          <button class="filter-btn" type="button" data-project-filter="personal" role="tab" aria-selected="false">Personal (1)</button>
+          <button class="filter-btn" type="button" data-project-filter="biomed" role="tab" aria-selected="false">Biomed Work (5)</button>
+          <button class="filter-btn" type="button" data-project-filter="web" role="tab" aria-selected="false">Web (3)</button>
+          <button class="filter-btn" type="button" data-project-filter="automation" role="tab" aria-selected="false">PWA &amp; Desktop (4)</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Academic Project 1 -->
+          <article class="card project-card reveal" data-project-category="academic" data-project-id="harmonic-alchemy">
+            <div class="project-banner project-banner--music" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M9 18V5l12-2v13"></path>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <circle cx="18" cy="16" r="3"></circle>
+                </svg>
+              </div>
+              <div class="wave-bars">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Jan 2026 – May 2026</span>
+                <span class="project-type">Mobile &amp; AI App</span>
+              </div>
+
+              <h3 class="project-title">Harmonic Alchemy</h3>
+              <p class="project-subtitle">AI-Powered Mood-Based Music Recommendation App</p>
+
+              <ul class="bullet-list">
+                <li>Developed a mobile application that recommends music based on detected user mood.</li>
+                <li>Implemented ML-based emotion detection using TensorFlow Lite and ONNX.</li>
+                <li>Integrated Audius API for music recommendations and Firebase Authentication for user login.</li>
+                <li>Developed <strong>Alchy</strong>, an AI assistant for music discovery and personalized
+                  recommendations.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">TensorFlow Lite</span>
+                <span class="tag">ONNX</span>
+                <span class="tag">Audius API</span>
+                <span class="tag">Firebase Auth</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="harmonic-alchemy">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Academic Project 2 -->
+          <article class="card project-card reveal" data-project-category="academic" data-project-id="sign-language">
+            <div class="project-banner project-banner--vision" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"></path>
+                  <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"></path>
+                  <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"></path>
+                  <path
+                    d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15">
+                  </path>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Jun 2025 – Oct 2025</span>
+                <span class="project-type">Computer Vision &amp; Web</span>
+              </div>
+
+              <h3 class="project-title">Real-Time Sign Language to Voice Converter</h3>
+              <p class="project-subtitle">Gesture Recognition &amp; Speech Accessibility System</p>
+
+              <ul class="bullet-list">
+                <li>Developed a real-time system to recognize sign language gestures and convert them into voice output.
+                </li>
+                <li>Implemented hand detection and gesture classification using computer vision and machine learning.
+                </li>
+                <li>Built an interactive application using Streamlit and Streamlit-WebRTC.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Streamlit-WebRTC</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="sign-language">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Personal Project: LightByte -->
+          <article class="card project-card project-card--featured reveal" data-project-category="personal web automation" data-project-id="lightbyte">
+            <div class="project-banner project-banner--compressor" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"></path>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Personal Project</span>
+                <span class="project-type">Web App &amp; Desktop Utility</span>
+              </div>
+
+              <h3 class="project-title">LightByte</h3>
+              <p class="project-subtitle">PDF &amp; Image Compressor (FastAPI, Python &amp; PHP)</p>
+
+              <ul class="bullet-list bullet-list--cols">
+                <li>Built a <strong>FastAPI + Pillow + Ghostscript + PyMuPDF</strong> engine for high-efficiency PDF and image compression.</li>
+                <li>Implemented <strong>WebP conversion</strong>, <strong>target-KB binary search</strong>, <strong>DPI control</strong>, and <strong>batch ZIP export</strong>.</li>
+                <li>Packaged a standalone <strong>Windows desktop <code>.exe</code> launcher</strong> for offline local usage.</li>
+                <li>Also adapted a <strong>PHP version</strong> integrated into web admin workflows for quick asset optimization.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Pillow</span>
+                <span class="tag">Ghostscript</span>
+                <span class="tag">PyMuPDF</span>
+                <span class="tag">WebP</span>
+                <span class="tag">PHP</span>
+                <span class="tag">Windows .exe</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="lightbyte">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biomed Project 1: Flagship Main Website -->
+          <article class="card project-card project-card--featured reveal" data-project-category="biomed web" data-project-id="biomed-main">
+            <div class="project-banner project-banner--platform" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Biomed Ingredients Pvt. Ltd.</span>
+                <span class="project-type">Full-Stack Web Platform</span>
+              </div>
+
+              <div class="project-heading-row">
+                <div>
+                  <h3 class="project-title">Bio Med Ingredients Main Website</h3>
+                  <p class="project-subtitle">biomedingredients.com &mdash; Enterprise PHP &amp; MySQL Platform</p>
+                </div>
+                <a
+                  href="https://biomedingredients.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-live-link"
+                >
+                  <span>Visit Live</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+
+              <ul class="bullet-list bullet-list--cols">
+                <li>Rebuilt from an earlier static copy and Django iteration into a full production <strong>PHP + MySQL</strong> platform.</li>
+                <li>Built an <strong>Admin CMS &amp; RBAC portal</strong> supporting <code>super_admin</code>, <code>hr</code>, <code>sales</code>, and <code>catalog</code> roles.</li>
+                <li>Integrated <strong>&ldquo;Ask AI&rdquo; Chatbot</strong> using Gemini waterfall with OpenAI fallback and PDF knowledge indexing.</li>
+                <li>Engineered <strong>Email Marketing &amp; Custom HTML Studio</strong> (Reply, Newsletter, Thank You, Celebration Greetings &mdash; Outlook VML / Gmail safe).</li>
+                <li>Delivered <strong>Lead CRM &amp; Expo Booking</strong>, <strong>Gated PDF/Certificate Unlocks</strong> with OTP &amp; anti-spam, and Visitor &amp; Engagement Analytics.</li>
+                <li>Added <strong>Instagram &amp; YouTube Auto-Sync</strong>, Festive/Seasonal Decorations Engine, Media Optimizers, File Cleaner, and Technical SEO (<code>llms.txt</code> / IndexNow).</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">RBAC CMS</span>
+                <span class="tag">Gemini / OpenAI</span>
+                <span class="tag">PDF Indexing</span>
+                <span class="tag">Lead CRM &amp; OTP</span>
+                <span class="tag">HTML Email Studio</span>
+                <span class="tag">SEO / IndexNow</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="biomed-main">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biomed Project 2: Australia Website -->
+          <article class="card project-card reveal" data-project-category="biomed web" data-project-id="biomed-australia">
+            <div class="project-banner project-banner--regional" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M3 10h18M9 10v10"></path>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Biomed Ingredients Pvt. Ltd.</span>
+                <span class="project-type">Regional Web App</span>
+              </div>
+
+              <h3 class="project-title">Bio Med Ingredients Australia Website</h3>
+              <p class="project-subtitle">Django-Based Regional Platform</p>
+
+              <ul class="bullet-list">
+                <li>Developed a dedicated regional website for the Australian market built with <strong>Python &amp; Django</strong>.</li>
+                <li>Structured reusable templates, application views, and SQLite database architecture.</li>
+                <li>Configured for cloud deployment on <strong>PythonAnywhere</strong> and <strong>Render</strong>.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Templates</span>
+                <span class="tag">PythonAnywhere</span>
+                <span class="tag">Render</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="biomed-australia">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biomed Project 3: Celebrations PWA -->
+          <article class="card project-card reveal" data-project-category="biomed automation" data-project-id="biomed-celebrations">
+            <div class="project-banner project-banner--pwa" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path>
+                  <rect x="2" y="7" width="20" height="5" rx="1"></rect>
+                  <path d="M12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7ZM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7Z"></path>
+                </svg>
+              </div>
+              <div class="wave-bars">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Biomed Ingredients Pvt. Ltd.</span>
+                <span class="project-type">Standalone PWA</span>
+              </div>
+
+              <h3 class="project-title">BioMed Celebrations</h3>
+              <p class="project-subtitle">Birthday &amp; Work Anniversary App (Installable PWA)</p>
+
+              <ul class="bullet-list">
+                <li>Built an installable <strong>Progressive Web App (PWA)</strong> with dedicated authentication and its own database.</li>
+                <li>Automated scheduled celebration greetings using <strong>cron-driven PHPMailer</strong> delivery.</li>
+                <li>Added a <strong>PDF / Excel / CSV roster importer</strong> and complete email delivery history logs.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">PWA</span>
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">PHPMailer</span>
+                <span class="tag">Cron Jobs</span>
+                <span class="tag">PDF / Excel / CSV</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="biomed-celebrations">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biomed Project 4: Spec Generator -->
+          <article class="card project-card reveal" data-project-category="biomed automation" data-project-id="spec-generator">
+            <div class="project-banner project-banner--desktop" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                  <path d="M14 2v6h6M8 13h8M8 17h6"></path>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Biomed Ingredients Pvt. Ltd.</span>
+                <span class="project-type">Desktop Automation (.exe)</span>
+              </div>
+
+              <h3 class="project-title">Spec Generator</h3>
+              <p class="project-subtitle">Automated PDF Specification Generator</p>
+
+              <ul class="bullet-list">
+                <li>Developed a <strong>Python + ReportLab + SQLite</strong> PDF specification generator for internal documentation workflows.</li>
+                <li>Implemented automated PDF parsing, structured spec sheet generation, and persistent SQLite record management.</li>
+                <li>Packaged as a standalone <strong>Windows executable (<code>.exe</code>)</strong> for seamless team deployment.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">ReportLab</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">PDF Parsing</span>
+                <span class="tag">Windows .exe</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="spec-generator">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Biomed Project 5: PDF Label Generator -->
+          <article class="card project-card reveal" data-project-category="biomed automation" data-project-id="label-generator">
+            <div class="project-banner project-banner--desktop" aria-hidden="true">
+              <div class="project-visual-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <div class="pulse-ring"></div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Biomed Ingredients Pvt. Ltd.</span>
+                <span class="project-type">Desktop Automation (.exe)</span>
+              </div>
+
+              <h3 class="project-title">PDF Label Generator</h3>
+              <p class="project-subtitle">Custom Product &amp; Shipping Label Studio</p>
+
+              <ul class="bullet-list">
+                <li>Built a <strong>CustomTkinter Windows desktop app (<code>.exe</code>)</strong> for generating custom product and shipping PDF labels.</li>
+                <li>Integrated <strong>SQLite history tracking</strong> and monthly data handling workflows for repeatable label batches.</li>
+              </ul>
+
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">CustomTkinter</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">PDF Generation</span>
+                <span class="tag">Windows .exe</span>
+              </div>
+              <div class="project-card-foot">
+                <button type="button" class="case-study-btn" data-open-project="label-generator">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <p>Want to inspect my code and repositories?</p>
+          <a href="https://github.com/Ajomon5114" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Visit github.com/Ajomon5114
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // Technical Toolkit</span>
+          <h2 class="section-title">Skills &amp; technologies</h2>
+        </div>
+
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab"
+            aria-selected="true">All</button>
+          <button class="filter-btn" type="button" data-filter="programming" role="tab"
+            aria-selected="false">Programming</button>
+          <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
+          <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false">Mobile &amp;
+            AI</button>
+          <button class="filter-btn" type="button" data-filter="data" role="tab"
+            aria-selected="false">Databases</button>
+          <button class="filter-btn" type="button" data-filter="soft" role="tab"
+            aria-selected="false">Professional</button>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal" data-category="programming">
+            <h3 class="skill-category">Programming Languages</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">PHP</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">C++</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="web">
+            <h3 class="skill-category">Web Development</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">Django</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="ai">
+            <h3 class="skill-category">Mobile &amp; AI Projects</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Flutter</span>
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill">TensorFlow Lite</span>
+              <span class="skill-pill">ONNX</span>
+              <span class="skill-pill">OpenCV</span>
+              <span class="skill-pill">Streamlit</span>
+              <span class="skill-pill">Streamlit-WebRTC</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="data">
+            <h3 class="skill-category">Databases</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">SQL</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="soft">
+            <h3 class="skill-category">Professional Skills</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Problem Solving</span>
+              <span class="skill-pill">Teamwork</span>
+              <span class="skill-pill">Adaptability</span>
+              <span class="skill-pill">Time Management</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="soft">
+            <h3 class="skill-category">Languages</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">English</span>
+              <span class="skill-pill">Hindi</span>
+              <span class="skill-pill">Malayalam</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Credentials Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // Education &amp; Credentials</span>
+          <h2 class="section-title">Academic background &amp; achievements</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="card edu-card reveal">
+            <span class="badge badge-accent">2024 – 2026</span>
+            <h3 class="edu-degree">Master of Computer Applications (MCA)</h3>
+            <p class="edu-field">Computer Application</p>
+            <p class="edu-school">College Of Engineering, Poonjar</p>
+            <p class="edu-score">CGPA: 7.12</p>
+          </article>
+
+          <article class="card edu-card reveal">
+            <span class="badge">2020 – 2023</span>
+            <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+            <p class="edu-field">Computer Application</p>
+            <p class="edu-school">St. George's College, Aruvithura</p>
+            <p class="edu-score">CGPA: 5.42</p>
+          </article>
+
+          <article class="card edu-card reveal">
+            <span class="badge">2018 – 2020</span>
+            <h3 class="edu-degree">Higher Secondary (XII)</h3>
+            <p class="edu-field">Senior Secondary Education</p>
+            <p class="edu-school">J.J Murphy Memorial H.S.S, Yendayar</p>
+            <p class="edu-score">Score: 66.8%</p>
+          </article>
+        </div>
+
+        <div class="creds-grid">
+          <div class="card cred-card reveal">
+            <div class="cred-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Certifications</h3>
+              <ul class="bullet-list">
+                <li>MOOC Course in Cloud Computing</li>
+                <li>Workshop on PHP</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card cred-card reveal">
+            <div class="cred-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Achievement</h3>
+              <p class="cred-text">District-level cricket player representing Kottayam district.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // Contact</span>
+          <h2 class="section-title">Let's build something reliable together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              Whether you're looking for an entry-level PHP / Python / Django developer, need help
+              maintaining and customizing web applications, or want to collaborate on a project,
+              feel free to reach out.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-row">
+                  <a href="mailto:ajomonthomas741@gmail.com" class="contact-value">ajomonthomas741@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="ajomonthomas741@gmail.com"
+                    aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-row">
+                  <a href="tel:+919562805114" class="contact-value">9562805114</a>
+                  <button type="button" class="copy-btn" data-copy="9562805114" aria-label="Copy phone number">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <p class="contact-value">Kottayam, Kerala (Currently in Verna, Goa)</p>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Profiles</span>
+                <div class="contact-links">
+                  <a href="https://www.linkedin.com/in/ajomon-thomas-51ab53278" target="_blank"
+                    rel="noopener noreferrer" class="link-underline">
+                    LinkedIn
+                  </a>
+                  <span aria-hidden="true">&bull;</span>
+                  <a href="https://github.com/Ajomon5114" target="_blank" rel="noopener noreferrer"
+                    class="link-underline">
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="card contact-form reveal">
+            <h3>Send a quick message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input id="sender-email" name="email" type="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Ajomon, I'd like to discuss..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email
+            </button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid reveal">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="Ajomon Thomas Home">
+            <span class="brand-mark">AT</span>
+            <span class="brand-stack">
+              <span class="brand-text">AJOMON THOMAS</span>
+              <span class="brand-sub">PHP &amp; WEB DEVELOPER</span>
+            </span>
+          </a>
+          <p class="footer-bio">
+            Developer building reliable PHP, Python/Django web platforms, desktop automation tools,
+            and applied AI/ML experiences.
+          </p>
+          <div class="footer-socials" aria-label="Footer social links">
+            <a href="https://github.com/Ajomon5114" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.95 10.95 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ajomon-thomas-51ab53278" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+            </a>
+            <a href="mailto:ajomonthomas741@gmail.com" class="footer-social-btn" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Featured Work Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Selected Work</h3>
+          <ul class="footer-links">
+            <li><a href="#projects">Harmonic Alchemy</a></li>
+            <li><a href="#projects">Sign Language to Voice</a></li>
+            <li><a href="#projects">LightByte Compressor</a></li>
+            <li><a href="https://biomedingredients.com" target="_blank" rel="noopener noreferrer">biomedingredients.com &nearr;</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Get in Touch</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:ajomonthomas741@gmail.com">ajomonthomas741@gmail.com</a></li>
+            <li><a href="tel:+919562805114">+91 9562805114</a></li>
+            <li><a href="assets/Ajomon-Thomas-Resume.pdf" download="Ajomon-Thomas-Resume.pdf">Download Resume (PDF) &darr;</a></li>
+            <li class="footer-meta-text">Kottayam, Kerala &bull; Verna, Goa</li>
+          </ul>
+          <div class="footer-status-pill">
+            <span class="footer-status-dot" aria-hidden="true"></span>
+            <span>Available for opportunities</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">AJOMON THOMAS</div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Ajomon Thomas. All rights reserved.</p>
+        <a href="#top" class="back-to-top">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case-Study Modal -->
+  <div
+    id="project-modal"
+    class="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="project-modal__backdrop" data-modal-close></div>
+    <div class="project-modal__dialog" role="document">
+      <button
+        type="button"
+        class="project-modal__close"
+        data-modal-close
+        aria-label="Close case study modal"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="project-modal__scroll">
+        <div class="project-modal__header">
+          <div class="project-modal__meta">
+            <span id="modal-badge" class="badge badge-accent"></span>
+            <span id="modal-type" class="project-type"></span>
+          </div>
+          <h2 id="modal-title" class="project-modal__title"></h2>
+          <p id="modal-subtitle" class="project-modal__subtitle"></p>
+        </div>
+
+        <div class="project-modal__content">
+          <div class="modal-section-grid">
+            <div class="modal-block">
+              <h3 class="modal-label">The Challenge</h3>
+              <p id="modal-problem" class="modal-text"></p>
+            </div>
+            <div class="modal-block">
+              <h3 class="modal-label">The Solution</h3>
+              <p id="modal-solution" class="modal-text"></p>
+            </div>
+          </div>
+
+          <div class="modal-block">
+            <h3 class="modal-label">Key Features &amp; Implementation</h3>
+            <ul id="modal-highlights" class="bullet-list"></ul>
+          </div>
+
+          <div class="modal-block">
+            <h3 class="modal-label">Tech Stack</h3>
+            <div id="modal-tags" class="tag-row modal-tags"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-modal__footer">
+        <div class="project-modal__nav">
+          <button type="button" id="modal-prev" class="btn btn-secondary btn-sm">&larr; Prev</button>
+          <button type="button" id="modal-next" class="btn btn-secondary btn-sm">Next &rarr;</button>
+        </div>
+        <div class="project-modal__links">
+          <a
+            id="modal-live-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+            hidden
+          >
+            <span>Visit Live</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10"></path>
+            </svg>
+          </a>
+          <a
+            id="modal-repo-link"
+            href="https://github.com/Ajomon5114"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm"
+          >
+            GitHub
+          </a>
+          <button type="button" class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
